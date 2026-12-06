@@ -1,0 +1,120 @@
+# v0 sandbox internal files
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+.snowflake/
+.v0-trash/
+.vercel/
+
+# Environment variables
+.env*.local
+
+# Docs con credenciales / infra privada (solo local, no subir)
+docs/infra-privada.md
+
+# Common ignores
+node_modules
+.next/
+.DS_Store
+tsconfig.tsbuildinfo
+
+.continue
+!desktop/docs/
+!desktop/docs/**
+
+proximas-integraciones/*
+!proximas-integraciones/PLAN-INTEGRACION.md
+!proximas-integraciones/README.md
+
+desktop/capturas/
+desktop/capturas/**
+
+desktop/Capturas Ejemplos/
+desktop/Capturas Ejemplos/**
+
+ejemplos/
+ejemplos/**
+
+
+# Cache incremental de TypeScript: se regenera en cada build
+*.tsbuildinfo
+
+# Configuracion local de Claude Code (permisos por maquina)
+.claude/
+
+# Configuración de agentes y editores local
+.agents/
+.cursor/
+.vscode/
+
+# Configuración local y credenciales
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+!.env.*.sample
+!.env.template
+!.env.*.template
+.envrc
+.npmrc
+.netrc
+.pypirc
+.secrets/
+credentials.json
+secrets.json
+service-account*.json
+google-services.json
+GoogleService-Info.plist
+keystore.properties
+local.properties
+.xcode.env.local
+*.keystore
+*.jks
+*.p8
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+id_ed25519
+id_rsa
+id_ecdsa
+id_dsa
+
+# Archivos generados y datos locales
+node_modules/
+.next-*/
+.expo/
+.gradle/
+.kotlin/
+DerivedData/
+xcuserdata/
+dist/
+web-build/
+*.log
+*.bak
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+**/public/uploads/
+**/data/uploads/
+*.apk
+*.aab
+*.ipa
+*.deb
+*.msi
+*.AppImage
+*.pkg.tar.zst
+
+# Copias operativas, volúmenes y archivos del editor
+.continue/
+postgres-data/
+mariadb-data/
+*.db
+*.dump
+*.sql.bak
+*.sql.zip
